@@ -1,0 +1,116 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="第 1 页" id="dLqO7GLNMJTOmx23jCB2">
+    <mxGraphModel dx="946" dy="704" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6CS18FVS6bzkCA9JJ327-27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-1" target="6CS18FVS6bzkCA9JJ327-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-1" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;test/halt.c&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="120" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-3" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;test/start.S&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="200" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-4" target="6CS18FVS6bzkCA9JJ327-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-4" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;machine/mipssim.cc&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;Machine : Run&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;Machine : OneInstruction&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="280" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-38" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-6" target="6CS18FVS6bzkCA9JJ327-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-6" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;machine/translate.cc&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;Machine :: ReadMem&lt;br&gt;Machine :: Translte&lt;/span&gt;&lt;/div&gt;&lt;div&gt;(Virtual Mem 2 Physical Mem)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="265" width="340" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-7" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;重點&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="310" y="33" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-8" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;非重點部分&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="665" y="33" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-9" target="6CS18FVS6bzkCA9JJ327-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-9" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;machine/machine.cc&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;Machine : RaiseException&lt;/span&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; text-wrap-mode: nowrap; background-color: transparent;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%26lt%3Bspan%20style%3D%26quot%3Bfont-size%3A%2017px%3B%26quot%3B%26gt%3Bmachine%2Ftranslate.cc%26lt%3B%2Fspan%26gt%3B%26lt%3Bdiv%26gt%3B%26lt%3Bspan%20style%3D%26quot%3Bfont-size%3A%2017px%3B%26quot%3B%26gt%3BMachine%20%3A%20ReadMem%26lt%3B%2Fspan%26gt%3B%26lt%3B%2Fdiv%26gt%3B%26lt%3Bdiv%26gt%3B%26lt%3Bbr%26gt%3B%26lt%3B%2Fdiv%26gt%3B%22%20style%3D%22rounded%3D0%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22570%22%20y%3D%22280%22%20width%3D%22320%22%20height%3D%2260%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="370" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-10" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;userprog/exception.cc&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;ExceptionHandler&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="460" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-11" target="6CS18FVS6bzkCA9JJ327-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-11" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;userprog/ksyscall.h&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;SysPrintInt&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="555" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-12" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;userprog/synchconsole.cc&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;SynchConsoleOutput::PutInt&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;SynchConsoleOutput::PutChar&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="640" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-13" target="6CS18FVS6bzkCA9JJ327-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="670" />
+              <mxPoint x="550" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-13" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;userprog/synchconsole.h&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;class SynchConsoleOutput&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;consoleOutput&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;CallBackObj&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="620" width="320" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-14" target="6CS18FVS6bzkCA9JJ327-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-14" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;machine&lt;/span&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;/console.cc&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;ConsoleOutput::PutChar&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="730" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-16" target="6CS18FVS6bzkCA9JJ327-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-16" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;machine&lt;/span&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;/console.h&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;class ConsoleOutPut&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="730" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-19" target="6CS18FVS6bzkCA9JJ327-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-19" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;lib&lt;/span&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;/sysdep.cc&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;WriteFile()&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;write(c lib)&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="830" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-21" target="6CS18FVS6bzkCA9JJ327-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-21" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;machine&lt;/span&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;/console.cc&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;ConsoleOutput::PutChar&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="830" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-22" target="6CS18FVS6bzkCA9JJ327-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-22" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;machine&lt;/span&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;/interrupt.cc&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;Interrupt::Schedule&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;List-&amp;gt;Inset&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="920" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-23" target="6CS18FVS6bzkCA9JJ327-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-23" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;lib&lt;/span&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;/list.h&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;SortList form STD list&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="920" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-42" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6CS18FVS6bzkCA9JJ327-25" target="6CS18FVS6bzkCA9JJ327-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-25" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;machine/mipssim.cc&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;Machine : Run&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;Interrupt : OneTick&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="1010" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6CS18FVS6bzkCA9JJ327-41" value="&lt;span style=&quot;font-size: 17px;&quot;&gt;machine/Interrupt.cc&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;CheckIfDue&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;Thread :: Yield&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="1109" width="320" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
